@@ -1,7 +1,9 @@
 import Image from "next/image"
 import SiteHeader from "@/components/site-header"
 import SiteFooter from "@/components/site-footer"
+import AffiliateCta from "@/components/affiliate-cta"
 import { HomeJsonLd } from "@/components/json-ld"
+import { affiliateDisclosure } from "@/lib/affiliate"
 import { activities, guides, stayCategories } from "@/lib/content"
 import { images } from "@/lib/images"
 import { site } from "@/lib/site"
@@ -42,10 +44,8 @@ export default function Home() {
             <p className="mt-6 text-lg md:text-xl text-white/95 max-w-2xl drop-shadow">
               Holiday parks, camping, hostels and beach stays — plus practical guides for K&apos;gari, 4WD beaches and weekends on the Fraser Coast.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a href="/accommodation" className="bg-rose-500 hover:bg-rose-600 text-white py-2.5 px-6 rounded transition-colors">
-                Find a stay
-              </a>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <AffiliateCta label="Find a stay" variant="primary" />
               <a
                 href="/things-to-do"
                 className="bg-white/15 hover:bg-white/25 border border-white/60 text-white py-2.5 px-6 rounded transition-colors"
@@ -53,7 +53,8 @@ export default function Home() {
                 Things to do
               </a>
             </div>
-            <p className="mt-6 text-sm text-white/85 max-w-xl">{site.disclaimer}</p>
+            <p className="mt-3 text-xs text-white/80 max-w-md">{affiliateDisclosure}</p>
+            <p className="mt-4 text-sm text-white/85 max-w-xl">{site.disclaimer}</p>
           </div>
         </div>
       </div>
@@ -122,6 +123,7 @@ export default function Home() {
               </a>
             ))}
           </div>
+          <AffiliateCta label="Check prices on Trip.com" showDisclosure className="mt-8" />
         </div>
       </section>
 

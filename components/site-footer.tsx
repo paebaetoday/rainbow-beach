@@ -1,5 +1,6 @@
 import Image from "next/image"
 import CurrentYear from "@/components/current-year"
+import { affiliateDisclosure } from "@/lib/affiliate"
 import { site } from "@/lib/site"
 
 export default function SiteFooter() {
@@ -11,6 +12,7 @@ export default function SiteFooter() {
             <Image src="/images/logo.png" alt={site.name} width={200} height={44} className="h-9 w-auto mb-4" />
             <p className="text-gray-600 max-w-md text-sm">{site.description}</p>
             <p className="text-gray-500 max-w-md text-xs mt-3">{site.disclaimer}</p>
+            <p className="text-gray-500 max-w-md text-xs mt-3">{affiliateDisclosure}</p>
           </div>
 
           <div className="grid grid-cols-2 gap-8">
