@@ -2,6 +2,7 @@ import SiteHeader from "@/components/site-header"
 import SiteFooter from "@/components/site-footer"
 import PageHero from "@/components/page-hero"
 import { BreadcrumbJsonLd, JsonLd } from "@/components/json-ld"
+import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
 const title = "Rainbow Beach 4WD and beach driving guide"
@@ -33,7 +34,7 @@ export default function BeachDrivingPage() {
         }}
       />
       <SiteHeader current="/beach-driving" />
-      <PageHero title="Beach driving" subtitle="Soft sand, rising tides and park alerts decide more trips than wishful thinking." image="/photos/4wd.webp" alt="" />
+      <PageHero title="Beach driving" subtitle="Soft sand, rising tides and park alerts decide more trips than wishful thinking." image={images.beachDriving.src} alt={images.beachDriving.alt} />
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto text-gray-700 space-y-4">
           <p>

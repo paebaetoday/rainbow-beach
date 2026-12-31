@@ -36,7 +36,7 @@ export default async function StayCategoryPage({ params }: { params: Promise<{ c
         ]}
       />
       <SiteHeader current="/accommodation" />
-      <PageHero title={item.name} subtitle={item.blurb} image={`/photos/${item.photo}.webp`} alt="" />
+      <PageHero title={item.name} subtitle={item.blurb} image={item.imageSrc} alt={item.imageAlt} />
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
           <div>

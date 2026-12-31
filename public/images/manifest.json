@@ -1,0 +1,119 @@
+[
+  {
+    "file": "home-hero.jpg",
+    "slug": "home-hero",
+    "intended_page": "Home (hero)",
+    "intended_path": "/",
+    "alt": "Coloured sand cliffs rising above the long sandy beach at Rainbow Beach, Queensland, in golden evening light",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "accommodation-hero.jpg",
+    "slug": "accommodation-hero",
+    "intended_page": "Accommodation (hero)",
+    "intended_path": "/accommodation",
+    "alt": "Tents and plain caravans set on grass beneath shady trees at a relaxed coastal campground near the beach",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "holiday-parks.jpg",
+    "slug": "holiday-parks",
+    "intended_page": "Holiday parks and cabins",
+    "intended_path": "/accommodation/holiday-parks",
+    "alt": "Timber holiday cabins with small verandahs nestled among gum trees near the Queensland coast",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "camping.jpg",
+    "slug": "camping",
+    "intended_page": "Camping",
+    "intended_path": "/accommodation/camping",
+    "alt": "A 4WD and tent set up for beach camping beside coastal dunes in the Great Sandy region",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "hostels.jpg",
+    "slug": "hostels",
+    "intended_page": "Hostels",
+    "intended_path": "/accommodation/hostels",
+    "alt": "Young travellers relaxing on a laid-back backpacker hostel deck with surfboards leaning against the railing",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "beachfront.jpg",
+    "slug": "beachfront",
+    "intended_page": "Beachfront stays",
+    "intended_path": "/accommodation/beachfront",
+    "alt": "View from a beachfront apartment balcony across the sand and ocean at Rainbow Beach",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "things-to-do-hero.jpg",
+    "slug": "things-to-do-hero",
+    "intended_page": "Things to do (hero)",
+    "intended_path": "/things-to-do",
+    "alt": "Carlo Sand Blow, a vast white sand dune overlooking the ocean and the small town of Rainbow Beach",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "kgari.jpg",
+    "slug": "kgari",
+    "intended_page": "K'gari (Fraser Island)",
+    "intended_path": "/kgari",
+    "alt": "Clear turquoise water and a curved white sand shore at Lake McKenzie on K'gari, bordered by native forest",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "beach-driving.jpg",
+    "slug": "beach-driving",
+    "intended_page": "Beach driving and 4WD guide",
+    "intended_path": "/beach-driving",
+    "alt": "A 4WD driving along the hard wet sand at low tide near Rainbow Beach, heading toward Double Island Point",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "getting-there.jpg",
+    "slug": "getting-there",
+    "intended_page": "Getting there",
+    "intended_path": "/getting-there",
+    "alt": "A quiet scenic road winding through coastal eucalypt forest toward Rainbow Beach",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "dolphins.jpg",
+    "slug": "dolphins",
+    "intended_page": "Tin Can Bay and dolphins",
+    "intended_path": "/things-to-do/tin-can-bay-dolphins",
+    "alt": "Wild bottlenose dolphins swimming through clear shallow water at Tin Can Bay at sunrise",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "fishing.jpg",
+    "slug": "fishing",
+    "intended_page": "Fishing",
+    "intended_path": "/things-to-do/fishing",
+    "alt": "A lone angler surf fishing from the beach at Rainbow Beach as the sun rises over the ocean",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "file": "og-image.jpg",
+    "slug": "og-image",
+    "intended_page": "About and social sharing (Open Graph)",
+    "intended_path": "/about-us",
+    "alt": "Sweeping view over the coastline, sand dunes and coloured cliffs of Rainbow Beach, Queensland",
+    "width": 1200,
+    "height": 630
+  }
+]

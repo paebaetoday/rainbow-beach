@@ -2,6 +2,7 @@ import SiteHeader from "@/components/site-header"
 import SiteFooter from "@/components/site-footer"
 import PageHero from "@/components/page-hero"
 import { BreadcrumbJsonLd, JsonLd } from "@/components/json-ld"
+import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
 const title = "K'gari (Fraser Island) trips from Rainbow Beach"
@@ -34,7 +35,7 @@ export default function KgariPage() {
         }}
       />
       <SiteHeader current="/kgari" />
-      <PageHero title="K'gari trips" subtitle="Barge access, day tours and self-drive considerations from the Rainbow Beach side." image="/photos/kgari.webp" alt="" />
+      <PageHero title="K'gari trips" subtitle="Barge access, day tours and self-drive considerations from the Rainbow Beach side." image={images.kgari.src} alt={images.kgari.alt} />
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto text-gray-700 space-y-4">
           <p>

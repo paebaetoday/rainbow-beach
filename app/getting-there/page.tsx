@@ -2,6 +2,7 @@ import SiteHeader from "@/components/site-header"
 import SiteFooter from "@/components/site-footer"
 import PageHero from "@/components/page-hero"
 import { BreadcrumbJsonLd, JsonLd } from "@/components/json-ld"
+import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
 const title = "Getting to Rainbow Beach, Queensland"
@@ -33,7 +34,7 @@ export default function GettingTherePage() {
         }}
       />
       <SiteHeader current="/getting-there" />
-      <PageHero title="Getting there" subtitle="Plan fuel, daylight and grocery stops before the last coastal stretch." image="/images/map-in-car.jpeg" alt="Road trip map in a car" />
+      <PageHero title="Getting there" subtitle="Plan fuel, daylight and grocery stops before the last coastal stretch." image={images.gettingThere.src} alt={images.gettingThere.alt} />
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto text-gray-700 space-y-4">
           <p>Most visitors arrive by road. Coach and tour transfers exist seasonally, but self-drive remains the flexible default for families and caravans.</p>

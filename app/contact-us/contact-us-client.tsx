@@ -8,6 +8,7 @@ import { Textarea } from "@/components/ui/textarea"
 import SiteHeader from "@/components/site-header"
 import SiteFooter from "@/components/site-footer"
 import PageHero from "@/components/page-hero"
+import { images } from "@/lib/images"
 
 export default function ContactUsClient() {
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -26,8 +27,8 @@ export default function ContactUsClient() {
       <PageHero
         title="Contact Us"
         subtitle="We'd love to hear from you. Questions about the guide are welcome — we can't take park bookings."
-        image="/images/australia-coastal-cove.jpeg"
-        alt="Coastal cove"
+        image={images.beachfront.src}
+        alt={images.beachfront.alt}
       />
 
       <div className="max-w-7xl mx-auto px-4 py-16 w-full">

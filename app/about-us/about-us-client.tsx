@@ -3,6 +3,7 @@
 import Image from "next/image"
 import SiteHeader from "@/components/site-header"
 import SiteFooter from "@/components/site-footer"
+import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
 export default function AboutUsClient() {
@@ -11,7 +12,7 @@ export default function AboutUsClient() {
       <SiteHeader current="/about-us" />
 
       <div className="relative w-full h-[400px] mt-[72px]">
-        <Image src="/images/australia-coastal-cove.jpeg" alt="Coastal cove in Australia" fill priority className="object-cover" />
+        <Image src={images.og.src} alt={images.og.alt} fill priority className="object-cover" sizes="100vw" />
         <div className="absolute inset-0 bg-black/20 flex items-center justify-center">
           <h1 className="text-5xl md:text-6xl font-bold text-white">About Us</h1>
         </div>
@@ -40,7 +41,7 @@ export default function AboutUsClient() {
               </div>
             </div>
             <div className="relative h-[500px] rounded-lg overflow-hidden">
-              <Image src="/images/australia-beach-kangaroos.jpeg" alt="Australian beach landscape" fill className="object-cover" />
+              <Image src={images.homeHero.src} alt={images.homeHero.alt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/60 to-transparent p-6" />
             </div>
           </div>

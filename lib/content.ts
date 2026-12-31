@@ -1,9 +1,12 @@
+import { activityImages, images, stayImages } from "@/lib/images"
+
 export type StayCategory = {
   slug: string
   name: string
   blurb: string
   description: string
-  photo: string
+  imageSrc: string
+  imageAlt: string
   points: string[]
   listings: { name: string; area: string; note: string; tags: string[]; url?: string }[]
 }
@@ -13,7 +16,8 @@ export type Activity = {
   name: string
   blurb: string
   description: string
-  photo: string
+  imageSrc: string
+  imageAlt: string
   sections: { heading: string; body: string[] }[]
 }
 
@@ -24,7 +28,8 @@ export type GuidePost = {
   metaTitle: string
   description: string
   excerpt: string
-  photo: string
+  imageSrc: string
+  imageAlt: string
   updated: string
   readMinutes: number
   intro: string[]
@@ -37,7 +42,8 @@ export const stayCategories: StayCategory[] = [
     name: "Holiday parks",
     blurb: "Cabins, powered sites and family bases",
     description: "Holiday parks around Rainbow Beach with cabins, powered sites and easy access to town and beach.",
-    photo: "holiday-parks",
+    imageSrc: stayImages["holiday-parks"].src,
+    imageAlt: stayImages["holiday-parks"].alt,
     points: [
       "Expect a mix of cabins, villas and powered or unpowered sites.",
       "Book early for school holidays and long weekends.",
@@ -65,7 +71,8 @@ export const stayCategories: StayCategory[] = [
     name: "Camping & caravans",
     blurb: "Powered sites through to Inskip bush camps",
     description: "Camping and caravan options near Rainbow Beach, including Inskip Peninsula permit camping.",
-    photo: "camping",
+    imageSrc: stayImages.camping.src,
+    imageAlt: stayImages.camping.alt,
     points: [
       "Holiday-park sites usually mean showers, laundry and dump points.",
       "Inskip Peninsula camping needs a Queensland Parks permit.",
@@ -92,7 +99,8 @@ export const stayCategories: StayCategory[] = [
     name: "Hostels",
     blurb: "Backpacker beds on the east-coast loop",
     description: "Budget dorms and shared stays for backpackers staging K'gari trips and beach days.",
-    photo: "hostels",
+    imageSrc: stayImages.hostels.src,
+    imageAlt: stayImages.hostels.alt,
     points: [
       "Ask about tour desk partnerships for K'gari day trips.",
       "Dorms fill before long weekends and peak winter backpacker season.",
@@ -112,7 +120,8 @@ export const stayCategories: StayCategory[] = [
     name: "Beachfront stays",
     blurb: "Cabins and holiday houses near the sand",
     description: "Self-contained cabins and beach-close stays for couples and families.",
-    photo: "beachfront",
+    imageSrc: stayImages.beachfront.src,
+    imageAlt: stayImages.beachfront.alt,
     points: [
       "Beachfront can mean ocean views or a short stroll — read listings carefully.",
       "Self-contained stays help with early beach starts and sandy kids.",
@@ -135,7 +144,8 @@ export const activities: Activity[] = [
     name: "Carlo Sand Blow",
     blurb: "Giant dune views behind town",
     description: "How to visit Carlo Sand Blow — walks, heat tips and footwear.",
-    photo: "carlo",
+    imageSrc: activityImages["carlo-sandblow"].src,
+    imageAlt: activityImages["carlo-sandblow"].alt,
     sections: [
       {
         heading: "What to expect",
@@ -158,7 +168,8 @@ export const activities: Activity[] = [
     name: "Coloured Sands",
     blurb: "Namesake mineral cliffs",
     description: "Guide to the Coloured Sands cliffs north of Rainbow Beach.",
-    photo: "coloured-sands",
+    imageSrc: activityImages["coloured-sands"].src,
+    imageAlt: activityImages["coloured-sands"].alt,
     sections: [
       {
         heading: "Getting there",
@@ -174,7 +185,8 @@ export const activities: Activity[] = [
     name: "Double Island Point",
     blurb: "Headland beach run",
     description: "Beach driving and walk notes for Double Island Point.",
-    photo: "double-island",
+    imageSrc: activityImages["double-island-point"].src,
+    imageAlt: activityImages["double-island-point"].alt,
     sections: [
       {
         heading: "Tide and vehicle sense",
@@ -190,7 +202,8 @@ export const activities: Activity[] = [
     name: "Inskip Point",
     blurb: "Camping, fishing and barges",
     description: "Inskip Point near Rainbow Beach — camping, fishing and K'gari barge access.",
-    photo: "inskip",
+    imageSrc: activityImages["inskip-point"].src,
+    imageAlt: activityImages["inskip-point"].alt,
     sections: [
       {
         heading: "Why people go",
@@ -206,7 +219,8 @@ export const activities: Activity[] = [
     name: "Tin Can Bay dolphins",
     blurb: "Nearby inlet wildlife stop",
     description: "How Tin Can Bay dolphin experiences fit a Rainbow Beach trip.",
-    photo: "tin-can",
+    imageSrc: activityImages["tin-can-bay-dolphins"].src,
+    imageAlt: activityImages["tin-can-bay-dolphins"].alt,
     sections: [
       {
         heading: "Visit thoughtfully",
@@ -222,7 +236,8 @@ export const activities: Activity[] = [
     name: "Fishing",
     blurb: "Beach and inlet casts",
     description: "Fishing around Rainbow Beach — licences, safety and seasonal sense.",
-    photo: "fishing",
+    imageSrc: activityImages.fishing.src,
+    imageAlt: activityImages.fishing.alt,
     sections: [
       {
         heading: "Before you cast",
@@ -254,7 +269,8 @@ export const guides: GuidePost[] = [
     metaTitle: "Rainbow Beach Weekend Guide | Rainbow Beach Stays",
     description: "A practical weekend plan for Rainbow Beach without invented prices.",
     excerpt: "Two days is enough for the sandblow, a beach session and a short run to Tin Can Bay.",
-    photo: "guide-weekend",
+    imageSrc: images.thingsToDoHero.src,
+    imageAlt: images.thingsToDoHero.alt,
     updated: "31 December 2026",
     readMinutes: 9,
     intro: [
@@ -285,7 +301,8 @@ export const guides: GuidePost[] = [
     metaTitle: "Rainbow Beach 4WD Guide | Rainbow Beach Stays",
     description: "Beach driving near Rainbow Beach: tyre pressures, tide windows and recovery etiquette.",
     excerpt: "Most beach recoveries start with tyres that were never dropped and a tide chart that was never checked twice.",
-    photo: "guide-4wd",
+    imageSrc: images.beachDriving.src,
+    imageAlt: images.beachDriving.alt,
     updated: "31 December 2026",
     readMinutes: 11,
     intro: [
@@ -312,7 +329,8 @@ export const guides: GuidePost[] = [
     metaTitle: "K'gari Day Trip from Rainbow Beach | Rainbow Beach Stays",
     description: "How Rainbow Beach works as a base for K'gari day trips and barge access.",
     excerpt: "Rainbow Beach is a strong Fraser Coast base if your K'gari plan involves barge access or a tour desk in town.",
-    photo: "guide-kgari",
+    imageSrc: images.kgari.src,
+    imageAlt: images.kgari.alt,
     updated: "31 December 2026",
     readMinutes: 10,
     intro: [
@@ -334,7 +352,8 @@ export const guides: GuidePost[] = [
     metaTitle: "Family Camping Rainbow Beach | Rainbow Beach Stays",
     description: "What families forget when camping or cabin-staying at Rainbow Beach.",
     excerpt: "Kids remember the beach. Parents remember whether anyone packed the dustpan for the tent floor.",
-    photo: "guide-family",
+    imageSrc: images.camping.src,
+    imageAlt: images.camping.alt,
     updated: "31 December 2026",
     readMinutes: 8,
     intro: ["Rainbow Beach is a classic family coastal break: short walks, big sand, fish and chips, and early nights."],
@@ -359,7 +378,8 @@ export const guides: GuidePost[] = [
     metaTitle: "Rainbow Beach Permits & Park Alerts | Rainbow Beach Stays",
     description: "Where to check Queensland Parks permits and beach driving access for Rainbow Beach, Cooloola and Inskip.",
     excerpt: "Screenshot the alert page before you lose reception on the beach track.",
-    photo: "guide-permits",
+    imageSrc: images.gettingThere.src,
+    imageAlt: images.gettingThere.alt,
     updated: "31 December 2026",
     readMinutes: 7,
     intro: [
@@ -385,7 +405,8 @@ export const guides: GuidePost[] = [
     metaTitle: "What to Pack for Rainbow Beach | Rainbow Beach Stays",
     description: "A packing list for Rainbow Beach trips covering beach days, sandblow walks and 4WD extras.",
     excerpt: "If it cannot survive sand, salt or a ute tray, leave it at home.",
-    photo: "guide-packing",
+    imageSrc: images.beachfront.src,
+    imageAlt: images.beachfront.alt,
     updated: "31 December 2026",
     readMinutes: 6,
     intro: ["Rainbow Beach packing is mostly about sun, sand and options for wind."],

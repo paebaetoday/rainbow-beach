@@ -4,12 +4,16 @@ import SiteFooter from "@/components/site-footer"
 import PageHero from "@/components/page-hero"
 import { BreadcrumbJsonLd, JsonLd } from "@/components/json-ld"
 import { guideAuthor, guides } from "@/lib/content"
+import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
 export const metadata = {
   title: "Guides & inspiration",
   description: "Practical Rainbow Beach guides: weekends, 4WD, K'gari, family camping and permits.",
   alternates: { canonical: "/guides" },
+  openGraph: {
+    images: [{ url: images.thingsToDoHero.src, alt: images.thingsToDoHero.alt }],
+  },
 }
 
 export default function GuidesPage() {
@@ -35,7 +39,12 @@ export default function GuidesPage() {
         }}
       />
       <SiteHeader current="/guides" />
-      <PageHero title="Guides" subtitle="Practical notes for stays, beach driving, K'gari trips and family weekends." image="/photos/guide-weekend.webp" alt="" />
+      <PageHero
+        title="Guides"
+        subtitle="Practical notes for stays, beach driving, K'gari trips and family weekends."
+        image={images.thingsToDoHero.src}
+        alt={images.thingsToDoHero.alt}
+      />
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <a href={`/guides/${guideAuthor.slug}`} className="flex flex-col sm:flex-row gap-5 rounded-xl border border-gray-100 p-6 bg-white shadow-sm mb-10">
@@ -53,7 +62,7 @@ export default function GuidesPage() {
             {guides.map((guide) => (
               <a key={guide.slug} href={`/guides/${guide.slug}`} className="rounded-xl overflow-hidden border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow">
                 <div className="relative h-48">
-                  <Image src={`/photos/${guide.photo}.webp`} alt="" fill className="object-cover" />
+                  <Image src={guide.imageSrc} alt={guide.imageAlt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
                 </div>
                 <div className="p-6">
                   <p className="text-rose-500 text-xs font-bold uppercase tracking-wide">{guide.kicker}</p>

@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { Inter } from "next/font/google"
 import { Analytics } from "@vercel/analytics/react"
 import "./globals.css"
+import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
 const inter = Inter({ subsets: ["latin"] })
@@ -21,9 +22,18 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_AU",
     url: site.domain,
+    images: [
+      {
+        url: images.og.src,
+        width: images.og.width,
+        height: images.og.height,
+        alt: images.og.alt,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    images: [images.og.src],
   },
 }
 

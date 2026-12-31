@@ -108,7 +108,7 @@ export default async function GuideSlugPage({ params }: { params: Promise<{ slug
             name: guideAuthor.name,
             url: `${site.domain}/guides/${guideAuthor.slug}`,
           },
-          image: `${site.domain}/photos/${guide.photo}.webp`,
+          image: `${site.domain}${guide.imageSrc}`,
         }}
       />
       <SiteHeader current="/guides" />
@@ -124,7 +124,7 @@ export default async function GuideSlugPage({ params }: { params: Promise<{ slug
           </p>
           <a href={`/guides/${guideAuthor.slug}`} className="inline-flex items-center gap-3 mt-6">
             <span className="relative h-12 w-12 rounded-full overflow-hidden">
-              <Image src={`/photos/${guideAuthor.photo}.webp`} alt="" fill className="object-cover" />
+              <Image src={`/photos/${guideAuthor.photo}.webp`} alt={guideAuthor.name} fill className="object-cover" />
             </span>
             <span>
               <span className="block font-semibold text-gray-800">By {guideAuthor.name}</span>
@@ -132,7 +132,7 @@ export default async function GuideSlugPage({ params }: { params: Promise<{ slug
             </span>
           </a>
           <div className="relative h-72 md:h-96 rounded-2xl overflow-hidden mt-8 mb-10">
-            <Image src={`/photos/${guide.photo}.webp`} alt="" fill className="object-cover" priority />
+            <Image src={guide.imageSrc} alt={guide.imageAlt} fill className="object-cover" priority sizes="(max-width: 768px) 100vw, 768px" />
           </div>
           {guide.intro.map((paragraph) => (
             <p key={paragraph} className="text-lg text-gray-700 mb-4 leading-relaxed">

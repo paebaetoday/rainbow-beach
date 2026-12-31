@@ -4,12 +4,16 @@ import SiteFooter from "@/components/site-footer"
 import PageHero from "@/components/page-hero"
 import { BreadcrumbJsonLd } from "@/components/json-ld"
 import { stayCategories } from "@/lib/content"
+import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
 export const metadata = {
   title: "Accommodation in Rainbow Beach",
   description: "Holiday parks, camping, hostels and beachfront cabins around Rainbow Beach, Queensland.",
   alternates: { canonical: "/accommodation" },
+  openGraph: {
+    images: [{ url: images.accommodationHero.src, alt: images.accommodationHero.alt }],
+  },
 }
 
 export default function AccommodationPage() {
@@ -25,8 +29,8 @@ export default function AccommodationPage() {
       <PageHero
         title="Accommodation"
         subtitle="Pick a stay style first — parks, camping, hostels or beachfront cabins."
-        image="/photos/holiday-parks.webp"
-        alt="Holiday park style coastal stay"
+        image={images.accommodationHero.src}
+        alt={images.accommodationHero.alt}
       />
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
@@ -41,7 +45,7 @@ export default function AccommodationPage() {
                 className="group rounded-xl overflow-hidden border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-shadow bg-white"
               >
                 <div className="relative h-48">
-                  <Image src={`/photos/${category.photo}.webp`} alt="" fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <Image src={category.imageSrc} alt={category.imageAlt} fill className="object-cover group-hover:scale-105 transition-transform duration-500" sizes="(max-width: 768px) 100vw, 50vw" />
                 </div>
                 <div className="p-6">
                   <div className="w-16 h-1 bg-rose-500 mb-4 rounded-full" />

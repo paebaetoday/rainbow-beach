@@ -52,7 +52,7 @@ export default async function ActivityPage({ params }: { params: Promise<{ slug:
         }}
       />
       <SiteHeader current="/things-to-do" />
-      <PageHero title={activity.name} subtitle={activity.blurb} image={`/photos/${activity.photo}.webp`} alt="" />
+      <PageHero title={activity.name} subtitle={activity.blurb} image={activity.imageSrc} alt={activity.imageAlt} />
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto">
           <a href="/things-to-do" className="text-rose-500 hover:text-rose-600 font-medium">

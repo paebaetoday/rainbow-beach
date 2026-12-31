@@ -3,6 +3,7 @@ import SiteHeader from "@/components/site-header"
 import SiteFooter from "@/components/site-footer"
 import { HomeJsonLd } from "@/components/json-ld"
 import { activities, guides, stayCategories } from "@/lib/content"
+import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
 export function generateMetadata() {
@@ -15,7 +16,11 @@ export function generateMetadata() {
     title: { absolute: title },
     description: site.description,
     alternates: { canonical: "/" },
-    openGraph: { title, description: site.description },
+    openGraph: {
+      title,
+      description: site.description,
+      images: [{ url: images.og.src, width: images.og.width, height: images.og.height, alt: images.og.alt }],
+    },
   }
 }
 
@@ -26,7 +31,7 @@ export default function Home() {
       <SiteHeader current="/" />
 
       <div className="relative w-full min-h-[620px] md:min-h-[700px] mt-[72px]">
-        <Image src="/images/hero-banner.png" alt="Aerial coastal beach and ocean" fill priority className="object-cover" />
+        <Image src={images.homeHero.src} alt={images.homeHero.alt} fill priority className="object-cover" sizes="100vw" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/35 to-transparent" />
         <div className="relative z-10 pt-20 pb-24 px-4">
           <div className="max-w-6xl mx-auto">
@@ -54,7 +59,7 @@ export default function Home() {
       </div>
 
       <section className="w-full h-[320px] relative">
-        <Image src="/photos/carlo.webp" alt="Sand dunes near Rainbow Beach" fill className="object-cover" />
+        <Image src={images.thingsToDoHero.src} alt={images.thingsToDoHero.alt} fill className="object-cover" sizes="100vw" />
         <div className="absolute inset-0 bg-black/35 flex flex-col justify-center max-w-6xl mx-auto px-8 md:px-16">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-white">First-timers guide to a Rainbow Beach weekend</h2>
           <a href="/guides/rainbow-beach-weekend" className="bg-rose-500 hover:bg-rose-600 text-white py-2 px-6 rounded transition-colors w-fit">
@@ -69,10 +74,11 @@ export default function Home() {
             <div className="lg:w-1/2">
               <div className="relative h-96 lg:h-full overflow-hidden rounded-lg min-h-[320px]">
                 <Image
-                  src="/images/australia-beach-kangaroos.jpeg"
-                  alt="Australian beach landscape"
+                  src={images.og.src}
+                  alt={images.og.alt}
                   fill
                   className="object-cover object-center hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                 />
               </div>
             </div>
@@ -107,7 +113,7 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {stayCategories.map((category) => (
               <a key={category.slug} href={`/accommodation/${category.slug}`} className="relative h-44 rounded-lg overflow-hidden group block">
-                <Image src={`/photos/${category.photo}.webp`} alt="" fill className="object-cover transition-transform group-hover:scale-110" />
+                <Image src={category.imageSrc} alt={category.imageAlt} fill className="object-cover transition-transform group-hover:scale-110" sizes="(max-width: 768px) 50vw, 25vw" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
                 <div className="absolute bottom-0 left-0 p-3 text-white">
                   <div className="font-medium">{category.name}</div>
@@ -125,7 +131,7 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {activities.map((activity) => (
               <a key={activity.slug} href={`/things-to-do/${activity.slug}`} className="relative h-40 rounded-lg overflow-hidden group block">
-                <Image src={`/photos/${activity.photo}.webp`} alt="" fill className="object-cover transition-transform group-hover:scale-110" />
+                <Image src={activity.imageSrc} alt={activity.imageAlt} fill className="object-cover transition-transform group-hover:scale-110" sizes="(max-width: 768px) 50vw, 33vw" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
                 <div className="absolute bottom-0 left-0 p-3 text-white font-medium">{activity.name}</div>
               </a>
@@ -168,7 +174,7 @@ export default function Home() {
             </div>
             <div className="lg:w-1/3 w-full">
               <div className="relative h-80 w-full overflow-hidden rounded-lg shadow-md">
-                <Image src="/images/australia-coastal-cove.jpeg" alt="Australian coastal cove" fill className="object-cover hover:scale-105 transition-transform duration-700" />
+                <Image src={images.gettingThere.src} alt={images.gettingThere.alt} fill className="object-cover hover:scale-105 transition-transform duration-700" sizes="(max-width: 1024px) 100vw, 33vw" />
               </div>
             </div>
           </div>
