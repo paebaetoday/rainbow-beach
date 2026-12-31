@@ -62,11 +62,16 @@ export default function Home() {
 
       <section className="w-full h-[320px] relative">
         <Image src={images.thingsToDoHero.src} alt={images.thingsToDoHero.alt} fill className="object-cover" sizes="100vw" />
-        <div className="absolute inset-0 bg-black/35 flex flex-col justify-center max-w-6xl mx-auto px-8 md:px-16">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-white">First-timers guide to a Rainbow Beach weekend</h2>
-          <a href="/guides/rainbow-beach-weekend" className="bg-rose-500 hover:bg-rose-600 text-white py-2 px-6 rounded transition-colors w-fit">
-            Read The Guide
-          </a>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent" aria-hidden />
+        <div className="absolute inset-0 flex flex-col justify-center">
+          <div className="max-w-6xl mx-auto w-full px-8 md:px-16">
+            <h2 className="text-2xl md:text-3xl font-bold mb-6 text-white [text-shadow:0_2px_12px_rgba(0,0,0,0.85),0_1px_3px_rgba(0,0,0,0.9)]">
+              First-timers guide to a Rainbow Beach weekend
+            </h2>
+            <a href="/guides/rainbow-beach-weekend" className="bg-rose-500 hover:bg-rose-600 text-white py-2 px-6 rounded transition-colors w-fit shadow-lg">
+              Read The Guide
+            </a>
+          </div>
         </div>
       </section>
 
