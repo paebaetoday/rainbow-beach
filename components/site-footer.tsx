@@ -84,9 +84,24 @@ export default function SiteFooter() {
           </div>
         </div>
 
-        <div className="border-t border-gray-200 pt-8 text-center text-xs text-gray-500 space-y-2">
-          <p>© <CurrentYear /> {site.name.toUpperCase()}</p>
-          <p>{site.disclaimer}</p>
+        <div className="border-t border-gray-200 pt-8 text-xs text-gray-500 space-y-3">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-x-3 gap-y-2 text-center">
+            <p>© <CurrentYear /> {site.name.toUpperCase()}</p>
+            <span className="hidden sm:inline text-gray-300" aria-hidden>
+              ·
+            </span>
+            <p className="inline-flex items-center gap-2">
+              <img
+                src="/images/au-flag.svg"
+                alt="Australian flag"
+                width={24}
+                height={12}
+                className="h-3 w-6 shrink-0 rounded-[1px] shadow-sm ring-1 ring-black/10"
+              />
+              <span>Proudly Australian</span>
+            </p>
+          </div>
+          <p className="text-center">{site.disclaimer}</p>
         </div>
       </div>
     </footer>
