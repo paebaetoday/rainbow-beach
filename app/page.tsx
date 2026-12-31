@@ -10,11 +10,7 @@ import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
 export function generateMetadata() {
-  const year = new Intl.DateTimeFormat("en-AU", {
-    timeZone: "Australia/Brisbane",
-    year: "numeric",
-  }).format(new Date())
-  const title = `Rainbow Beach Stays ${year} — Parks, Camping & Things to Do`
+  const title = "Rainbow Beach Holiday Park Accommodation | Rainbow Beach Stays"
   return {
     title: { absolute: title },
     description: site.description,
@@ -36,10 +32,11 @@ export default function Home() {
       <section className="mt-[72px] bg-gradient-to-b from-rose-50 via-white to-white">
         <div className="max-w-6xl mx-auto px-4 pt-8 pb-6 md:pt-10 md:pb-8">
           <p className="text-rose-500 tracking-[0.2em] uppercase text-sm mb-3">{site.name}</p>
-          <h1 className="text-3xl md:text-5xl lg:text-6xl text-gray-900 font-bold max-w-3xl leading-tight">
-            Stay close to the coloured sands
+          <h1 className="text-3xl md:text-5xl lg:text-6xl text-gray-900 font-bold max-w-4xl leading-tight">
+            Rainbow Beach Holiday Park Accommodation
           </h1>
-          <p className="mt-4 text-base md:text-lg text-gray-700 max-w-2xl">
+          <p className="mt-3 text-lg md:text-xl text-gray-700 max-w-2xl font-medium">Stay close to the coloured sands</p>
+          <p className="mt-3 text-base md:text-lg text-gray-600 max-w-2xl">
             Holiday parks, camping, hostels and beach stays — plus practical guides for K&apos;gari, 4WD beaches and weekends on the Fraser Coast.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -52,7 +49,6 @@ export default function Home() {
             </a>
           </div>
           <p className="mt-3 text-xs text-gray-500 max-w-md">{affiliateDisclosure}</p>
-          <p className="mt-2 text-sm text-gray-500 max-w-xl">{site.disclaimer}</p>
 
           <div className="mt-8">
             <ParkPhotoGallery />

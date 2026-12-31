@@ -11,7 +11,6 @@ export default function SiteFooter() {
           <div className="mb-2 md:mb-0">
             <Image src="/images/logo.png" alt={site.name} width={200} height={44} className="h-9 w-auto mb-4" />
             <p className="text-gray-600 max-w-md text-sm">{site.description}</p>
-            <p className="text-gray-500 max-w-md text-xs mt-3">{site.disclaimer}</p>
             <p className="text-gray-500 max-w-md text-xs mt-3">{affiliateDisclosure}</p>
           </div>
 
@@ -85,8 +84,9 @@ export default function SiteFooter() {
           </div>
         </div>
 
-        <div className="border-t border-gray-200 pt-8 text-center text-xs text-gray-500">
-          © <CurrentYear /> {site.name.toUpperCase()}
+        <div className="border-t border-gray-200 pt-8 text-center text-xs text-gray-500 space-y-2">
+          <p>© <CurrentYear /> {site.name.toUpperCase()}</p>
+          <p>{site.disclaimer}</p>
         </div>
       </div>
     </footer>
