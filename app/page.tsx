@@ -41,9 +41,11 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 pt-8 pb-6 md:pt-10 md:pb-8">
           <p className="text-rose-500 tracking-[0.2em] uppercase text-sm mb-3">{site.name}</p>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-gray-900 font-bold max-w-5xl leading-snug md:leading-tight text-balance">
-            Rainbow Beach Caravan Parks, Camping &amp; Holiday Park Accommodation QLD
+            Rainbow Beach Caravan Parks, Camping &amp; Holiday Park Accommodation, Queensland
           </h1>
-          <p className="mt-3 text-lg md:text-xl text-gray-700 max-w-2xl font-medium">Stay close to the coloured sands</p>
+          <p className="mt-3 text-base sm:text-lg md:text-xl text-gray-700 max-w-2xl font-medium text-balance">
+            A newcomer&apos;s guide to staying near the coloured sands
+          </p>
           <p className="mt-3 text-base md:text-lg text-gray-600 max-w-2xl">
             Holiday parks, camping, hostels and beach stays — plus practical guides for K&apos;gari, 4WD beaches and weekends on the Fraser Coast.
           </p>
