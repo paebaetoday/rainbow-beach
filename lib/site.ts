@@ -1,6 +1,6 @@
 export const site = {
   name: "Rainbow Beach Stays",
-  domain: "https://rainbowbeachholidaypark.com.au",
+  domain: "https://www.rainbowbeachholidaypark.com.au",
   description:
     "Independent guide to Rainbow Beach accommodation, holiday parks, camping, hostels, K'gari trips and 4WD beach driving.",
   disclaimer: "An independent guide to Rainbow Beach, not affiliated with any holiday park.",

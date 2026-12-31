@@ -15,6 +15,11 @@ export function HomeJsonLd() {
           url: `${site.domain}/`,
           description: site.description,
           inLanguage: "en-AU",
+          publisher: {
+            "@type": "Organization",
+            name: site.name,
+            url: site.domain,
+          },
         },
         {
           "@context": "https://schema.org",
@@ -26,20 +31,14 @@ export function HomeJsonLd() {
         },
         {
           "@context": "https://schema.org",
-          "@type": "TravelAgency",
-          name: site.name,
-          url: site.domain,
-          description: site.description,
-          disambiguatingDescription: site.disclaimer,
-          areaServed: {
-            "@type": "Place",
-            name: "Rainbow Beach",
-            address: {
-              "@type": "PostalAddress",
-              addressLocality: "Rainbow Beach",
-              addressRegion: "QLD",
-              addressCountry: "AU",
-            },
+          "@type": "Place",
+          name: "Rainbow Beach",
+          description: "Coastal town on Queensland's Fraser Coast, known for coloured sand cliffs, Carlo Sand Blow and access to K'gari.",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Rainbow Beach",
+            addressRegion: "QLD",
+            addressCountry: "AU",
           },
         },
       ]}
