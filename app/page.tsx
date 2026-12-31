@@ -9,16 +9,24 @@ import { activities, guides, stayCategories } from "@/lib/content"
 import { images } from "@/lib/images"
 import { site } from "@/lib/site"
 
+const homeTitle = "Rainbow Beach Holiday Park Accommodation & Caravan Sites QLD"
+const homeDescription =
+  "Pull up the van at Rainbow Beach. Powered caravan sites, beachside camping and cabins near the coloured sands, Carlo Sand Blow and the K'gari ferry."
+
 export function generateMetadata() {
-  const title = "Rainbow Beach Holiday Park Accommodation | Rainbow Beach Stays"
   return {
-    title: { absolute: title },
-    description: site.description,
+    title: { absolute: homeTitle },
+    description: homeDescription,
     alternates: { canonical: "/" },
     openGraph: {
-      title,
-      description: site.description,
+      title: homeTitle,
+      description: homeDescription,
       images: [{ url: images.og.src, width: images.og.width, height: images.og.height, alt: images.og.alt }],
+    },
+    twitter: {
+      title: homeTitle,
+      description: homeDescription,
+      images: [images.og.src],
     },
   }
 }

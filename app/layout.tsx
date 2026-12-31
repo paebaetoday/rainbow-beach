@@ -11,7 +11,7 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: `${site.name} — Rainbow Beach accommodation & travel guide`,
+    default: `${site.name} | Rainbow Beach accommodation and travel guide`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -22,6 +22,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_AU",
     url: site.domain,
+    title: `${site.name} | Rainbow Beach accommodation and travel guide`,
+    description: site.description,
     images: [
       {
         url: images.og.src,
@@ -33,6 +35,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    title: `${site.name} | Rainbow Beach accommodation and travel guide`,
+    description: site.description,
     images: [images.og.src],
   },
 }
