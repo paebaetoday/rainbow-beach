@@ -2,6 +2,7 @@ import Image from "next/image"
 import SiteHeader from "@/components/site-header"
 import SiteFooter from "@/components/site-footer"
 import AffiliateCta from "@/components/affiliate-cta"
+import ParkPhotoGallery from "@/components/park-photo-gallery"
 import { HomeJsonLd } from "@/components/json-ld"
 import { affiliateDisclosure } from "@/lib/affiliate"
 import { activities, guides, stayCategories } from "@/lib/content"
@@ -32,32 +33,32 @@ export default function Home() {
       <HomeJsonLd />
       <SiteHeader current="/" />
 
-      <div className="relative w-full min-h-[620px] md:min-h-[700px] mt-[72px]">
-        <Image src={images.homeHero.src} alt={images.homeHero.alt} fill priority className="object-cover" sizes="100vw" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/35 to-transparent" />
-        <div className="relative z-10 pt-20 pb-24 px-4">
-          <div className="max-w-6xl mx-auto">
-            <p className="text-rose-200 tracking-[0.2em] uppercase text-sm mb-4 drop-shadow">{site.name}</p>
-            <h1 className="text-4xl md:text-6xl text-white font-bold max-w-3xl drop-shadow-lg leading-tight">
-              Stay close to the coloured sands
-            </h1>
-            <p className="mt-6 text-lg md:text-xl text-white/95 max-w-2xl drop-shadow">
-              Holiday parks, camping, hostels and beach stays — plus practical guides for K&apos;gari, 4WD beaches and weekends on the Fraser Coast.
-            </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <AffiliateCta label="Find a stay" variant="primary" />
-              <a
-                href="/things-to-do"
-                className="bg-white/15 hover:bg-white/25 border border-white/60 text-white py-2.5 px-6 rounded transition-colors"
-              >
-                Things to do
-              </a>
-            </div>
-            <p className="mt-3 text-xs text-white/80 max-w-md">{affiliateDisclosure}</p>
-            <p className="mt-4 text-sm text-white/85 max-w-xl">{site.disclaimer}</p>
+      <section className="mt-[72px] bg-gradient-to-b from-rose-50 via-white to-white">
+        <div className="max-w-6xl mx-auto px-4 pt-8 pb-6 md:pt-10 md:pb-8">
+          <p className="text-rose-500 tracking-[0.2em] uppercase text-sm mb-3">{site.name}</p>
+          <h1 className="text-3xl md:text-5xl lg:text-6xl text-gray-900 font-bold max-w-3xl leading-tight">
+            Stay close to the coloured sands
+          </h1>
+          <p className="mt-4 text-base md:text-lg text-gray-700 max-w-2xl">
+            Holiday parks, camping, hostels and beach stays — plus practical guides for K&apos;gari, 4WD beaches and weekends on the Fraser Coast.
+          </p>
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <AffiliateCta label="Find a stay" variant="primary" />
+            <a
+              href="/things-to-do"
+              className="border border-rose-500 text-rose-500 hover:bg-rose-50 py-2.5 px-6 rounded transition-colors"
+            >
+              Things to do
+            </a>
+          </div>
+          <p className="mt-3 text-xs text-gray-500 max-w-md">{affiliateDisclosure}</p>
+          <p className="mt-2 text-sm text-gray-500 max-w-xl">{site.disclaimer}</p>
+
+          <div className="mt-8">
+            <ParkPhotoGallery />
           </div>
         </div>
-      </div>
+      </section>
 
       <section className="w-full h-[320px] relative">
         <Image src={images.thingsToDoHero.src} alt={images.thingsToDoHero.alt} fill className="object-cover" sizes="100vw" />
