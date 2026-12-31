@@ -1,0 +1,92 @@
+import Image from "next/image"
+import CurrentYear from "@/components/current-year"
+import { site } from "@/lib/site"
+
+export default function SiteFooter() {
+  return (
+    <footer className="bg-white border-t border-gray-200 pt-16 pb-8 mt-auto">
+      <div className="max-w-6xl mx-auto px-4">
+        <div className="flex flex-col md:flex-row justify-between mb-12 gap-10">
+          <div className="mb-2 md:mb-0">
+            <Image src="/images/logo.png" alt={site.name} width={200} height={44} className="h-9 w-auto mb-4" />
+            <p className="text-gray-600 max-w-md text-sm">{site.description}</p>
+            <p className="text-gray-500 max-w-md text-xs mt-3">{site.disclaimer}</p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-8">
+            <div>
+              <h3 className="text-gray-800 font-medium mb-4">Quick Links</h3>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <a href="/" className="text-gray-600 hover:text-rose-500">
+                    Home
+                  </a>
+                </li>
+                <li>
+                  <a href="/accommodation" className="text-gray-600 hover:text-rose-500">
+                    Accommodation
+                  </a>
+                </li>
+                <li>
+                  <a href="/things-to-do" className="text-gray-600 hover:text-rose-500">
+                    Things to do
+                  </a>
+                </li>
+                <li>
+                  <a href="/guides" className="text-gray-600 hover:text-rose-500">
+                    Guides
+                  </a>
+                </li>
+                <li>
+                  <a href="/about-us" className="text-gray-600 hover:text-rose-500">
+                    About Us
+                  </a>
+                </li>
+                <li>
+                  <a href="/contact-us" className="text-gray-600 hover:text-rose-500">
+                    Contact Us
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="text-gray-800 font-medium mb-4">Plan your trip</h3>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <a href="/kgari" className="text-gray-600 hover:text-rose-500">
+                    K&apos;gari trips
+                  </a>
+                </li>
+                <li>
+                  <a href="/beach-driving" className="text-gray-600 hover:text-rose-500">
+                    Beach driving
+                  </a>
+                </li>
+                <li>
+                  <a href="/getting-there" className="text-gray-600 hover:text-rose-500">
+                    Getting there
+                  </a>
+                </li>
+                <li>
+                  <a href="/accommodation/holiday-parks" className="text-gray-600 hover:text-rose-500">
+                    Holiday parks
+                  </a>
+                </li>
+                <li>
+                  <a href="/accommodation/camping" className="text-gray-600 hover:text-rose-500">
+                    Camping
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-gray-200 pt-8 text-center text-xs text-gray-500">
+          © <CurrentYear /> {site.name.toUpperCase()}
+        </div>
+      </div>
+    </footer>
+  )
+}

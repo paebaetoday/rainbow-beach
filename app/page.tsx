@@ -1,0 +1,181 @@
+import Image from "next/image"
+import SiteHeader from "@/components/site-header"
+import SiteFooter from "@/components/site-footer"
+import { HomeJsonLd } from "@/components/json-ld"
+import { activities, guides, stayCategories } from "@/lib/content"
+import { site } from "@/lib/site"
+
+export function generateMetadata() {
+  const year = new Intl.DateTimeFormat("en-AU", {
+    timeZone: "Australia/Brisbane",
+    year: "numeric",
+  }).format(new Date())
+  const title = `Rainbow Beach Stays ${year} — Parks, Camping & Things to Do`
+  return {
+    title: { absolute: title },
+    description: site.description,
+    alternates: { canonical: "/" },
+    openGraph: { title, description: site.description },
+  }
+}
+
+export default function Home() {
+  return (
+    <main className="min-h-screen flex flex-col">
+      <HomeJsonLd />
+      <SiteHeader current="/" />
+
+      <div className="relative w-full min-h-[620px] md:min-h-[700px] mt-[72px]">
+        <Image src="/images/hero-banner.png" alt="Aerial coastal beach and ocean" fill priority className="object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/35 to-transparent" />
+        <div className="relative z-10 pt-20 pb-24 px-4">
+          <div className="max-w-6xl mx-auto">
+            <p className="text-rose-200 tracking-[0.2em] uppercase text-sm mb-4 drop-shadow">{site.name}</p>
+            <h1 className="text-4xl md:text-6xl text-white font-bold max-w-3xl drop-shadow-lg leading-tight">
+              Stay close to the coloured sands
+            </h1>
+            <p className="mt-6 text-lg md:text-xl text-white/95 max-w-2xl drop-shadow">
+              Holiday parks, camping, hostels and beach stays — plus practical guides for K&apos;gari, 4WD beaches and weekends on the Fraser Coast.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a href="/accommodation" className="bg-rose-500 hover:bg-rose-600 text-white py-2.5 px-6 rounded transition-colors">
+                Find a stay
+              </a>
+              <a
+                href="/things-to-do"
+                className="bg-white/15 hover:bg-white/25 border border-white/60 text-white py-2.5 px-6 rounded transition-colors"
+              >
+                Things to do
+              </a>
+            </div>
+            <p className="mt-6 text-sm text-white/85 max-w-xl">{site.disclaimer}</p>
+          </div>
+        </div>
+      </div>
+
+      <section className="w-full h-[320px] relative">
+        <Image src="/photos/carlo.webp" alt="Sand dunes near Rainbow Beach" fill className="object-cover" />
+        <div className="absolute inset-0 bg-black/35 flex flex-col justify-center max-w-6xl mx-auto px-8 md:px-16">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-white">First-timers guide to a Rainbow Beach weekend</h2>
+          <a href="/guides/rainbow-beach-weekend" className="bg-rose-500 hover:bg-rose-600 text-white py-2 px-6 rounded transition-colors w-fit">
+            Read The Guide
+          </a>
+        </div>
+      </section>
+
+      <section className="py-20 px-4">
+        <div className="max-w-6xl mx-auto">
+          <div className="flex flex-col lg:flex-row gap-8">
+            <div className="lg:w-1/2">
+              <div className="relative h-96 lg:h-full overflow-hidden rounded-lg min-h-[320px]">
+                <Image
+                  src="/images/australia-beach-kangaroos.jpeg"
+                  alt="Australian beach landscape"
+                  fill
+                  className="object-cover object-center hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            </div>
+            <div className="lg:w-1/2">
+              <div className="border-3 border-[rgba(228,78,115,0.15)] rounded-lg p-8">
+                <h2 className="text-2xl text-rose-500 font-light mb-2">Plan your trip with</h2>
+                <h3 className="text-3xl text-gray-800 font-medium mb-6">{site.name}</h3>
+                <p className="text-gray-600 mb-6">
+                  Practical, independent notes for backpackers, families and caravanners sharing Rainbow Beach — from Carlo Sand Blow to Inskip Point and K&apos;gari day trips.
+                </p>
+                <div className="border border-gray-200 rounded-lg p-6">
+                  <h4 className="text-xl text-rose-500 font-medium mb-4 border-l-4 border-rose-500 pl-3">Why use this guide?</h4>
+                  <ul className="space-y-3 text-gray-700">
+                    <li>Clear stay categories without fake park bookings</li>
+                    <li>Things to do with tide and permit sense checks</li>
+                    <li>K&apos;gari and 4WD notes written for real trips</li>
+                    <li>No invented prices, phone numbers or reviews</li>
+                  </ul>
+                  <a href="/about-us" className="inline-block bg-rose-500 hover:bg-rose-600 text-white py-2 px-6 rounded transition-colors mt-6">
+                    About us
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 px-4 bg-gray-50">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-2xl text-rose-500 font-light mb-8 border-l-4 border-rose-500 pl-3">Where to stay</h2>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {stayCategories.map((category) => (
+              <a key={category.slug} href={`/accommodation/${category.slug}`} className="relative h-44 rounded-lg overflow-hidden group block">
+                <Image src={`/photos/${category.photo}.webp`} alt="" fill className="object-cover transition-transform group-hover:scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+                <div className="absolute bottom-0 left-0 p-3 text-white">
+                  <div className="font-medium">{category.name}</div>
+                  <div className="text-xs text-white/85">{category.blurb}</div>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 px-4">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-2xl text-rose-500 font-light mb-8 border-l-4 border-rose-500 pl-3">Things to do</h2>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+            {activities.map((activity) => (
+              <a key={activity.slug} href={`/things-to-do/${activity.slug}`} className="relative h-40 rounded-lg overflow-hidden group block">
+                <Image src={`/photos/${activity.photo}.webp`} alt="" fill className="object-cover transition-transform group-hover:scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+                <div className="absolute bottom-0 left-0 p-3 text-white font-medium">{activity.name}</div>
+              </a>
+            ))}
+          </div>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a href="/kgari" className="bg-rose-500 hover:bg-rose-600 text-white py-2 px-6 rounded transition-colors">
+              K&apos;gari trips
+            </a>
+            <a href="/beach-driving" className="border border-rose-500 text-rose-500 hover:bg-rose-50 py-2 px-6 rounded transition-colors">
+              Beach driving
+            </a>
+            <a href="/getting-there" className="border border-gray-300 text-gray-700 hover:bg-gray-50 py-2 px-6 rounded transition-colors">
+              Getting there
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 px-4 bg-gray-50">
+        <div className="max-w-6xl mx-auto">
+          <div className="flex flex-col lg:flex-row gap-8 items-center">
+            <div className="lg:w-2/3">
+              <h2 className="text-2xl text-rose-500 font-light mb-2 border-l-4 border-rose-500 pl-3">Latest guides</h2>
+              <p className="text-gray-700 mb-6">
+                Weekend plans, packing lists, permits and 4WD basics — written for travellers who want useful detail without brochure fluff.
+              </p>
+              <ul className="space-y-3">
+                {guides.slice(0, 4).map((guide) => (
+                  <li key={guide.slug}>
+                    <a href={`/guides/${guide.slug}`} className="text-gray-800 hover:text-rose-500 font-medium">
+                      {guide.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <a href="/guides" className="inline-block bg-rose-500 hover:bg-rose-600 text-white py-2 px-6 rounded transition-colors mt-6">
+                All guides
+              </a>
+            </div>
+            <div className="lg:w-1/3 w-full">
+              <div className="relative h-80 w-full overflow-hidden rounded-lg shadow-md">
+                <Image src="/images/australia-coastal-cove.jpeg" alt="Australian coastal cove" fill className="object-cover hover:scale-105 transition-transform duration-700" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <SiteFooter />
+    </main>
+  )
+}
