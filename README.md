@@ -3,7 +3,8 @@
 Independent accommodation and travel guide for Rainbow Beach, Queensland.
 
 **Brand:** Rainbow Beach Stays  
-**Domain:** www.rainbowbeachholidaypark.com.au  
+**Domain:** rainbowbeachholidaypark.com.au  
+ 
  
 **Disclaimer:** An independent guide to Rainbow Beach, not affiliated with any holiday park.
 
@@ -30,6 +31,6 @@ Create a new Vercel project pointed at this repository:
 | Build Command | `npm run build` |
 | Install Command | `npm ci` / `npm install` |
 | Production Branch | `main` |
-| Domain | `www.rainbowbeachholidaypark.com.au` |
+| Domain | `rainbowbeachholidaypark.com.au` |
 
 No required env vars. Contact form uses FormSubmit (same approach as Mr Resort); update the form email in `app/contact-us/contact-us-client.tsx` if needed.
