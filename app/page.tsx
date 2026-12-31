@@ -40,8 +40,8 @@ export default function Home() {
       <section className="mt-[72px] bg-gradient-to-b from-rose-50 via-white to-white">
         <div className="max-w-6xl mx-auto px-4 pt-8 pb-6 md:pt-10 md:pb-8">
           <p className="text-rose-500 tracking-[0.2em] uppercase text-sm mb-3">{site.name}</p>
-          <h1 className="text-3xl md:text-5xl lg:text-6xl text-gray-900 font-bold max-w-4xl leading-tight">
-            Rainbow Beach Holiday Park Accommodation
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-gray-900 font-bold max-w-5xl leading-snug md:leading-tight text-balance">
+            Rainbow Beach Caravan Parks, Camping &amp; Holiday Park Accommodation QLD
           </h1>
           <p className="mt-3 text-lg md:text-xl text-gray-700 max-w-2xl font-medium">Stay close to the coloured sands</p>
           <p className="mt-3 text-base md:text-lg text-gray-600 max-w-2xl">
