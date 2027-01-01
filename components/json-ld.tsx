@@ -27,7 +27,7 @@ export function HomeJsonLd() {
           name: site.name,
           url: site.domain,
           description: site.disclaimer,
-          logo: `${site.domain}/images/logo.png`,
+          logo: `${site.domain}/icon-512.png`,
         },
         {
           "@context": "https://schema.org",

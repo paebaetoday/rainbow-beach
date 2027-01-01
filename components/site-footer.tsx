@@ -1,4 +1,3 @@
-import Image from "next/image"
 import CurrentYear from "@/components/current-year"
 import { affiliateDisclosure } from "@/lib/affiliate"
 import { site } from "@/lib/site"
@@ -9,7 +8,15 @@ export default function SiteFooter() {
       <div className="max-w-6xl mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between mb-12 gap-10">
           <div className="mb-2 md:mb-0">
-            <Image src="/images/logo.png" alt={site.name} width={200} height={44} className="h-9 w-auto mb-4" />
+            <a href="/" className="inline-block mb-4">
+              <img
+                src="/images/logo-horizontal.svg"
+                alt="Rainbow Beach Stays"
+                width={140}
+                height={44}
+                className="h-8 w-auto sm:h-9"
+              />
+            </a>
             <p className="text-gray-600 max-w-md text-sm">{site.description}</p>
             <p className="text-gray-500 max-w-md text-xs mt-3">{affiliateDisclosure}</p>
           </div>

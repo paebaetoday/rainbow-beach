@@ -1,9 +1,8 @@
 "use client"
 
-import Image from "next/image"
 import { useState } from "react"
 import { Menu, X } from "lucide-react"
-import { navLinks, site } from "@/lib/site"
+import { navLinks } from "@/lib/site"
 
 export default function SiteHeader({ current }: { current?: string }) {
   const [open, setOpen] = useState(false)
@@ -12,7 +11,14 @@ export default function SiteHeader({ current }: { current?: string }) {
     <header className="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm">
       <div className="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center gap-4">
         <a href="/" className="flex items-center shrink-0">
-          <Image src="/images/logo.png" alt={site.name} width={220} height={48} className="h-10 w-auto" />
+          {/* SVG wordmark — prefer over raster for crisp edges */}
+          <img
+            src="/images/logo-horizontal.svg"
+            alt="Rainbow Beach Stays"
+            width={153}
+            height={48}
+            className="h-8 w-auto sm:h-9 md:h-11 lg:h-12"
+          />
         </a>
 
         <nav className="hidden lg:flex flex-wrap justify-end gap-x-6 gap-y-2 text-sm">
