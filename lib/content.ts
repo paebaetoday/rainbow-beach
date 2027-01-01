@@ -48,7 +48,7 @@ export const stayCategories: StayCategory[] = [
       "Expect a mix of cabins, villas and powered or unpowered sites.",
       "Book early for school holidays and long weekends.",
       "Confirm pet rules, generator hours and check-in times with the park.",
-      "BIG4 Rainbow Beach (formerly Rainbow Beach Holiday Park) at Carlo Road is still trading — book via their official site. This guide is not affiliated with them.",
+      "BIG4 Rainbow Beach (formerly Rainbow Beach Holiday Park) at Carlo Road is still trading. Book via their official site. This guide is not affiliated with them.",
     ],
     listings: [
       {
@@ -123,7 +123,7 @@ export const stayCategories: StayCategory[] = [
     imageSrc: stayImages.beachfront.src,
     imageAlt: stayImages.beachfront.alt,
     points: [
-      "Beachfront can mean ocean views or a short stroll — read listings carefully.",
+      "Beachfront can mean ocean views or a short stroll, so read listings carefully.",
       "Self-contained stays help with early beach starts and sandy kids.",
       "Check parking for 4WDs if you plan beach driving from your door.",
     ],
@@ -131,7 +131,7 @@ export const stayCategories: StayCategory[] = [
       {
         name: "Cabins & villas",
         area: "Rainbow Beach & surrounds",
-        note: "Self-contained cabins suit families and couples. Inventory changes by season — confirm linen and bedding with the operator.",
+        note: "Self-contained cabins suit families and couples. Inventory changes by season, so confirm linen and bedding with the operator.",
         tags: ["Self-contained", "Families"],
       },
     ],
@@ -143,7 +143,7 @@ export const activities: Activity[] = [
     slug: "carlo-sandblow",
     name: "Carlo Sand Blow",
     blurb: "Giant dune views behind town",
-    description: "How to visit Carlo Sand Blow — walks, heat tips and footwear.",
+    description: "How to visit Carlo Sand Blow: walks, heat tips and footwear.",
     imageSrc: activityImages["carlo-sandblow"].src,
     imageAlt: activityImages["carlo-sandblow"].alt,
     sections: [
@@ -151,7 +151,7 @@ export const activities: Activity[] = [
         heading: "What to expect",
         body: [
           "Carlo Sand Blow is the huge parabolic dune rising behind Rainbow Beach, with wide views across the township and Cooloola coast.",
-          "Surfaces are soft and reflective — bring sun protection even on cooler days. Follow signed tracks and temporary closures.",
+          "Surfaces are soft and reflective, so bring sun protection even on cooler days. Follow signed tracks and temporary closures.",
         ],
       },
       {
@@ -201,7 +201,7 @@ export const activities: Activity[] = [
     slug: "inskip-point",
     name: "Inskip Point",
     blurb: "Camping, fishing and barges",
-    description: "Inskip Point near Rainbow Beach — camping, fishing and K'gari barge access.",
+    description: "Inskip Point near Rainbow Beach: camping, fishing and K'gari barge access.",
     imageSrc: activityImages["inskip-point"].src,
     imageAlt: activityImages["inskip-point"].alt,
     sections: [
@@ -225,7 +225,7 @@ export const activities: Activity[] = [
       {
         heading: "Visit thoughtfully",
         body: [
-          "Follow on-site guidance about feeding, touching and crowd behaviour. Schedules can change — confirm locally on the day.",
+          "Follow on-site guidance about feeding, touching and crowd behaviour. Schedules can change, so confirm locally on the day.",
           "Combine with a Rainbow Beach base if you want beach time and inlet time in one trip.",
         ],
       },
@@ -235,7 +235,7 @@ export const activities: Activity[] = [
     slug: "fishing",
     name: "Fishing",
     blurb: "Beach and inlet casts",
-    description: "Fishing around Rainbow Beach — licences, safety and seasonal sense.",
+    description: "Fishing around Rainbow Beach: licences, safety and seasonal sense.",
     imageSrc: activityImages.fishing.src,
     imageAlt: activityImages.fishing.alt,
     sections: [
@@ -243,7 +243,7 @@ export const activities: Activity[] = [
         heading: "Before you cast",
         body: [
           "Check current licences, bag limits and closures with official Queensland sources.",
-          "Night fishing and soft-sand launches need extra care — tell someone your plan and watch tides.",
+          "Night fishing and soft-sand launches need extra care. Tell someone your plan and watch tides.",
         ],
       },
     ],
@@ -256,7 +256,7 @@ export const guideAuthor = {
   role: "Coastal Guide Editor",
   photo: "author",
   bio: [
-    "G'day — I'm Jordan, Coastal Guide Editor at Rainbow Beach Stays. I write practical notes for families, caravanners and backpackers sharing the same stretch of sand.",
+    "G'day. I'm Jordan, Coastal Guide Editor at Rainbow Beach Stays. I write practical notes for families, caravanners and backpackers sharing the same stretch of sand.",
     "Golden rule: check the tide chart twice, pack more water than pride, and never dig into the Coloured Sands cliffs.",
   ],
 }
@@ -288,7 +288,7 @@ export const guides: GuidePost[] = [
       {
         heading: "Sunday: Tin Can Bay or Inskip",
         paragraphs: [
-          "Drive to Tin Can Bay for the dolphin precinct if that is on your list — follow staff instructions.",
+          "Drive to Tin Can Bay for the dolphin precinct if that is on your list. Follow staff instructions.",
           "Alternatively head toward Inskip for fishing views and barge atmosphere. Camping there needs its own permit plan.",
         ],
       },
@@ -306,7 +306,7 @@ export const guides: GuidePost[] = [
     updated: "31 December 2026",
     readMinutes: 11,
     intro: [
-      "Beach driving around Rainbow Beach, Double Island Point and Cooloola is brilliant when you are prepared — and expensive when you are not.",
+      "Beach driving around Rainbow Beach, Double Island Point and Cooloola is brilliant when you are prepared, and expensive when you are not.",
     ],
     sections: [
       {
@@ -388,7 +388,7 @@ export const guides: GuidePost[] = [
     sections: [
       {
         heading: "What usually needs a check",
-        paragraphs: ["Not every activity needs a paid permit — but beach camping and many recreation-area activities do."],
+        paragraphs: ["Not every activity needs a paid permit, but beach camping and many recreation-area activities do."],
         bullets: [
           "Cooloola / Great Sandy recreation area access and camping",
           "Inskip Peninsula camping rules",

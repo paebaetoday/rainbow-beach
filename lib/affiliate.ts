@@ -1,4 +1,4 @@
-/** Trip.com partner booking link — single source for all stay CTAs. */
+/** Trip.com partner booking link: single source for all stay CTAs. */
 export const tripAffiliateUrl = "https://www.trip.com/t/eFr1azSymX2" as const
 
 export const affiliateDisclosure =

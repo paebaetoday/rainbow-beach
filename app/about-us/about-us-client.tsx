@@ -29,7 +29,7 @@ export default function AboutUsClient() {
               <div className="space-y-6 text-gray-600">
                 <p>{site.disclaimer}</p>
                 <p>
-                  {site.name} helps travellers compare stay styles and plan practical days around Rainbow Beach — holiday parks, camping, hostels, beachfront cabins, sandblow walks, beach driving and K&apos;gari trips.
+                  {site.name} helps travellers compare stay styles and plan practical days around Rainbow Beach: holiday parks, camping, hostels, beachfront cabins, sandblow walks, beach driving and K&apos;gari trips.
                 </p>
                 <p>
                   The domain rainbowbeachholidaypark.com.au previously pointed at a holiday park that still trades today as BIG4 Rainbow Beach. This site does not claim to be that park, does not reuse its branding, and does not offer fake bookings for it. A factual mention among other stay options is fine; official details belong on their website.

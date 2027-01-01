@@ -38,11 +38,11 @@ export default function BeachDrivingPage() {
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto text-gray-700 space-y-4">
           <p>
-            Beach driving near Rainbow Beach — including runs toward{" "}
+            Beach driving near Rainbow Beach, including runs toward{" "}
             <a href="/things-to-do/double-island-point" className="text-rose-500 hover:text-rose-600">
               Double Island Point
-            </a>{" "}
-            — is a highlight when you are prepared.
+            </a>
+            , is a highlight when you are prepared.
           </p>
           <h2 className="text-2xl text-rose-500 font-light border-l-4 border-rose-500 pl-3 pt-4">Non-negotiables</h2>
           <ol className="list-decimal pl-5 space-y-2">

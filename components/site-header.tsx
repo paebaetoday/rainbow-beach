@@ -11,7 +11,7 @@ export default function SiteHeader({ current }: { current?: string }) {
     <header className="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm">
       <div className="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center gap-4">
         <a href="/" className="flex items-center shrink-0">
-          {/* SVG wordmark — prefer over raster for crisp edges */}
+          {/* SVG wordmark: prefer over raster for crisp edges */}
           <img
             src="/images/logo-horizontal.svg"
             alt="Rainbow Beach Stays"

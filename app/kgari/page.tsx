@@ -39,7 +39,7 @@ export default function KgariPage() {
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto text-gray-700 space-y-4">
           <p>
-            K&apos;gari (Fraser Island) is a World Heritage island with beach highways, freshwater lakes and rainforest pockets. From Rainbow Beach you are positioned for barge access via the Inskip side and for town-based day tours — confirm operators and timetables locally.
+            K&apos;gari (Fraser Island) is a World Heritage island with beach highways, freshwater lakes and rainforest pockets. From Rainbow Beach you are positioned for barge access via the Inskip side and for town-based day tours. Confirm operators and timetables locally.
           </p>
           <h2 className="text-2xl text-rose-500 font-light border-l-4 border-rose-500 pl-3 pt-4">Choose an approach</h2>
           <ul className="list-disc pl-5 space-y-2">

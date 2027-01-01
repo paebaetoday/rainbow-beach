@@ -14,7 +14,7 @@ export function generateMetadata({ params }: { params: Promise<{ slug: string }>
   return params.then(({ slug }) => {
     if (slug === guideAuthor.slug) {
       return {
-        title: `${guideAuthor.name} — ${guideAuthor.role}`,
+        title: `${guideAuthor.name} | ${guideAuthor.role}`,
         description: guideAuthor.bio[0],
         alternates: { canonical: `/guides/${guideAuthor.slug}` },
       }

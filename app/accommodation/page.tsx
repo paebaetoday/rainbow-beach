@@ -28,7 +28,7 @@ export default function AccommodationPage() {
       <SiteHeader current="/accommodation" />
       <PageHero
         title="Accommodation"
-        subtitle="Pick a stay style first — parks, camping, hostels or beachfront cabins."
+        subtitle="Pick a stay style first: parks, camping, hostels or beachfront cabins."
         image={images.accommodationHero.src}
         alt={images.accommodationHero.alt}
       />

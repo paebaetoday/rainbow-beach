@@ -26,7 +26,7 @@ export default function ContactUsClient() {
       <SiteHeader current="/contact-us" />
       <PageHero
         title="Contact Us"
-        subtitle="We'd love to hear from you. Questions about the guide are welcome — we can't take park bookings."
+        subtitle="We'd love to hear from you. Questions about the guide are welcome, but we can't take park bookings."
         image={images.beachfront.src}
         alt={images.beachfront.alt}
       />

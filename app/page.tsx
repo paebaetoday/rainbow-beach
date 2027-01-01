@@ -47,7 +47,7 @@ export default function Home() {
             A newcomer&apos;s guide to staying near the coloured sands
           </p>
           <p className="mt-3 text-base md:text-lg text-gray-600 max-w-2xl">
-            Holiday parks, camping, hostels and beach stays — plus practical guides for K&apos;gari, 4WD beaches and weekends on the Fraser Coast.
+            Holiday parks, camping, hostels and beach stays, plus practical guides for K&apos;gari, 4WD beaches and weekends on the Fraser Coast.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <AffiliateCta label="Find a stay" variant="primary" />
@@ -100,7 +100,7 @@ export default function Home() {
                 <h2 className="text-2xl text-rose-500 font-light mb-2">Plan your trip with</h2>
                 <h3 className="text-3xl text-gray-800 font-medium mb-6">{site.name}</h3>
                 <p className="text-gray-600 mb-6">
-                  Practical, independent notes for backpackers, families and caravanners sharing Rainbow Beach — from Carlo Sand Blow to Inskip Point and K&apos;gari day trips.
+                  Practical, independent notes for backpackers, families and caravanners sharing Rainbow Beach, from Carlo Sand Blow to Inskip Point and K&apos;gari day trips.
                 </p>
                 <div className="border border-gray-200 rounded-lg p-6">
                   <h4 className="text-xl text-rose-500 font-medium mb-4 border-l-4 border-rose-500 pl-3">Why use this guide?</h4>
@@ -171,7 +171,7 @@ export default function Home() {
             <div className="lg:w-2/3">
               <h2 className="text-2xl text-rose-500 font-light mb-2 border-l-4 border-rose-500 pl-3">Latest guides</h2>
               <p className="text-gray-700 mb-6">
-                Weekend plans, packing lists, permits and 4WD basics — written for travellers who want useful detail without brochure fluff.
+                Weekend plans, packing lists, permits and 4WD basics, written for travellers who want useful detail without brochure fluff.
               </p>
               <ul className="space-y-3">
                 {guides.slice(0, 4).map((guide) => (
